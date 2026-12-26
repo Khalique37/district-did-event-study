@@ -1,0 +1,4 @@
+DiD estimate 0.068 (SE 0.016, p=0.000)
+Pre-trend joint test p=0.849
+Placebo (treatment 2011) estimate -0.013, p=0.503
+Permutation p=0.004
